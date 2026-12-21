@@ -6,6 +6,71 @@
     <title>Document</title>
 </head>
 <body>
+
+    <header>
+
+        <a href="index.html"><img src="../Multimedia/new_cn_logo.svg"/></a>
+        <h1>Create an Account</h1>    
+    </header>
+    
+    <section id="registration-form">
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" 
+                name="fullname" required/>
+                <br/>
+                <br/>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" 
+                name="email" required/>
+                <br/>
+                <br/>
+
+                <label for="newUsername">Username:</label>
+                <input type="text" id="newUsername" 
+                name="newUsername" required/>
+                <br/>
+                <br/>
+
+                <label for="newPassword">Password:</label>
+                <input type="password" id="newPassword" 
+                name="newPassword" required/>
+                <br/>
+                <br/>
+
+                <label for="userType">User Type:</label>
+                <select id="userType" name="userType" required>
+
+                    <option value="" disabled selected>Select User Type</option>
+                    <option value="student">Student</option>
+                    <option value="instructor">Instructor</option>
+                </select>
+
+                <br/>
+                <br/>
+
+                 <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+
+                    <option value="course1">Web Development</option>
+                    <option value="course2">Data science fundamental</option>
+                    <option value="course3">Digital Marketing</option>
+                    <option value="course4">Android Development</option>
+                </select>
+
+                <br/>
+                <br/>
+
+                <button type="submit"> Register</button>
+            </fieldset>
+        </form>
+
+    </section>
     
 </body>
 </html>
